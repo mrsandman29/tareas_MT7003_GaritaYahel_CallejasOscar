@@ -1,5 +1,5 @@
 def filtrar_vocales(cadena, bandera):
-    # definicion codigos de error  
+    # definicion codigos de error
     error_tipo = -100
     error_letras = -200
     error_vacia = -300
@@ -62,7 +62,7 @@ def encontrar_extremos(lista):
         if not isinstance(i, (int, float)) or isinstance(i, bool):
             return error_num, None, None
 
-    return exito, min(lista),max(lista)
+    return exito, min(lista), max(lista)
 
 
 print(encontrar_extremos(1))
